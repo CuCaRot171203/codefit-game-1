@@ -1,0 +1,5 @@
+# No external dependencies required for the game.
+# Python 3.10+ is recommended.
+
+# Optional only for generating .docx documentation:
+# python-docx
